@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vamsi Vardhan | Portfolio</title>
+    <meta name="description" content="Portfolio of Vamsi Vardhan Ippili - Computer Science Engineer, Developer, and Data Enthusiast.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">&lt;Vamsi /&gt;</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#training" class="nav-link">Training</a></li>
+                <li><a href="#certificates" class="nav-link">Certificates</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i data-lucide="menu"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- HERO -->
+        <section id="hero" class="hero">
+            <div class="container">
+                <div class="hero-wrapper">
+                    <div class="hero-content">
+                        <p class="hero-greeting fade-in">Hello, I'm</p>
+                        <h1 class="fade-in"><span class="highlight">Vamsi Vardhan</span></h1>
+                        <h2 class="typewriter-container">
+                            <span id="typewriter"></span><span class="cursor">|</span>
+                        </h2>
+                        <p class="hero-description fade-in">Building practical software solutions and exploring the depths of modern technology.</p>
+                        <div class="hero-btns fade-in">
+                            <a href="#projects" class="btn btn-primary"><i data-lucide="folder-open" style="width:18px;height:18px;margin-right:8px;"></i>View Projects</a>
+                            <a href="#" class="btn btn-secondary"><i data-lucide="download" style="width:18px;height:18px;margin-right:8px;"></i>Download Resume</a>
+                        </div>
+                        <div class="hero-socials fade-in">
+                            <a href="https://github.com/vamsi1421" target="_blank"><i data-lucide="github"></i></a>
+                            <a href="https://www.linkedin.com/in/vamsi-vardhan/" target="_blank"><i data-lucide="linkedin"></i></a>
+                            <a href="mailto:vamsivardhan.ippili@gmail.com"><i data-lucide="mail"></i></a>
+                        </div>
+                    </div>
+                    <div class="hero-image fade-in">
+                        <div class="profile-img-wrapper">
+                            <img src="profile.jpg" alt="Vamsi Vardhan" onerror="this.style.display='none';document.getElementById('profilePlaceholder').style.display='flex';">
+                            <div class="profile-placeholder" id="profilePlaceholder" style="display:none;">
+                                <i data-lucide="user" style="width:64px;height:64px;color:#9333ea;"></i>
+                                <p style="margin-top:8px;font-size:0.85rem;color:#94a3b8;">Add your photo here</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="glow-effect"></div>
+            <div class="glow-effect glow-2"></div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="glass-card about-card">
+                    <p>I am a dedicated Computer Science and Engineering student at Lovely Professional University with a strong foundation in programming, data analysis, and web development. Passionate about building efficient software solutions and uncovering insights through data, I thrive on solving complex problems and continuously expanding my technical skill set.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">My Skills</h2>
+                <div class="skills-grid">
+                    <div class="glass-card skill-category">
+                        <h3><i data-lucide="code-2" style="width:20px;height:20px;margin-right:8px;color:var(--accent-purple);"></i>Languages</h3>
+                        <div class="skill-item">
+                            <span>C++</span>
+                            <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Python</span>
+                            <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>C</span>
+                            <div class="progress-bar"><div class="progress" style="width: 75%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Java</span>
+                            <div class="progress-bar"><div class="progress" style="width: 70%;"></div></div>
+                        </div>
+                    </div>
+                    <div class="glass-card skill-category">
+                        <h3><i data-lucide="layout" style="width:20px;height:20px;margin-right:8px;color:var(--accent-purple);"></i>Frameworks</h3>
+                        <div class="skill-item">
+                            <span>HTML</span>
+                            <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>CSS</span>
+                            <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Bootstrap</span>
+                            <div class="progress-bar"><div class="progress" style="width: 75%;"></div></div>
+                        </div>
+                    </div>
+                    <div class="glass-card skill-category">
+                        <h3><i data-lucide="wrench" style="width:20px;height:20px;margin-right:8px;color:var(--accent-purple);"></i>Tools & Platforms</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">VS Code</span>
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">GitHub</span>
+                            <span class="skill-tag">AWS</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">Figma</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <div class="projects-grid">
+                    <div class="glass-card project-card">
+                        <div class="project-header">
+                            <i data-lucide="bar-chart-3" class="project-icon"></i>
+                            <span class="project-date">Mar 2025</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>Electric Vehicle Dashboard</h3>
+                            <p>Developed an interactive EV Dashboard using Power BI and Tableau. Cleaned and processed over 5,000 EV records with dynamic filters. Delivered insights on year-over-year growth in EV adoption, top manufacturers, and range-based preferences.</p>
+                            <div class="project-tags">
+                                <span>Excel</span>
+                                <span>Power BI</span>
+                                <span>Tableau</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/vamsi1421" target="_blank"><i data-lucide="github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glass-card project-card">
+                        <div class="project-header">
+                            <i data-lucide="hotel" class="project-icon"></i>
+                            <span class="project-date">May 2025</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>Hotel Reservation Analysis Dashboard</h3>
+                            <p>Designed an interactive Power BI dashboard for hotel reservation data. Used bar charts, line charts, and KPI cards to highlight patterns. Automated reporting, reducing manual data analysis efforts by ~60%.</p>
+                            <div class="project-tags">
+                                <span>Power BI</span>
+                                <span>DAX</span>
+                                <span>Power Query</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/vamsi1421" target="_blank"><i data-lucide="github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRAINING -->
+        <section id="training" class="section">
+            <div class="container">
+                <h2 class="section-title">Summer Training</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-card timeline-content">
+                            <h3>CSE Pathshala</h3>
+                            <p class="timeline-date">Jul 2025</p>
+                            <p class="timeline-subtitle">C++ Programming: OOPs and DSA</p>
+                            <ul class="timeline-list">
+                                <li>Developed a scalable Music Playlist Manager using linked lists and hash maps for fast song addition, deletion, and search.</li>
+                                <li>Built an intuitive React-based UI with Redux for real-time state management.</li>
+                                <li>Optimized playlist navigation with clean, modular algorithms.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICATES -->
+        <section id="certificates" class="section">
+            <div class="container">
+                <h2 class="section-title">Certificates</h2>
+                <div class="certificates-grid">
+                    <a href="https://drive.google.com/file/d/1eyI8DqCm6Z1Qq6lJ-OsypW9opYLETHLf/view?usp=drivesdk" target="_blank" class="glass-card cert-card cert-link">
+                        <i data-lucide="award" class="cert-icon"></i>
+                        <h3>Introduction to IoT</h3>
+                        <p>NPTEL</p>
+                        <span class="cert-date">Nov 2025</span>
+                        <span class="cert-view"><i data-lucide="external-link" style="width:14px;height:14px;margin-right:4px;"></i>View</span>
+                    </a>
+                    <a href="https://drive.google.com/file/d/1X_f3exUGtZgWAiGi8XnNyYhmmk7_cZwm/view?usp=drivesdk" target="_blank" class="glass-card cert-card cert-link">
+                        <i data-lucide="award" class="cert-icon"></i>
+                        <h3>DSA with C++</h3>
+                        <p>CSE Pathshala</p>
+                        <span class="cert-date">Jul 2025</span>
+                        <span class="cert-view"><i data-lucide="external-link" style="width:14px;height:14px;margin-right:4px;"></i>View</span>
+                    </a>
+                    <div class="glass-card cert-card">
+                        <i data-lucide="award" class="cert-icon"></i>
+                        <h3>Data Structures & Algorithm</h3>
+                        <p>Neo Colab</p>
+                        <span class="cert-date">May 2024</span>
+                    </div>
+                    <div class="glass-card cert-card">
+                        <i data-lucide="award" class="cert-icon"></i>
+                        <h3>C Programming Language</h3>
+                        <p>Neo Colab</p>
+                        <span class="cert-date">Jan 2024</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACHIEVEMENTS -->
+        <section id="achievements" class="section">
+            <div class="container">
+                <h2 class="section-title">Achievements</h2>
+                <div class="achievements-grid">
+                    <div class="glass-card achievement-card">
+                        <i data-lucide="trophy" class="achievement-icon"></i>
+                        <h3>Python Badge</h3>
+                        <p>HackerRank</p>
+                    </div>
+                    <div class="glass-card achievement-card">
+                        <i data-lucide="trophy" class="achievement-icon"></i>
+                        <h3>Java Badge</h3>
+                        <p>HackerRank</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section id="education" class="section">
+            <div class="container">
+                <h2 class="section-title">Education</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-card timeline-content">
+                            <h3>Lovely Professional University</h3>
+                            <p class="timeline-date">Aug 2023 – Present</p>
+                            <p class="timeline-subtitle">B.Tech in Computer Science & Engineering</p>
+                            <p>CGPA: 6.3 &bull; Phagwara, Punjab</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-card timeline-content">
+                            <h3>Vizag Defense Academy</h3>
+                            <p class="timeline-date">Mar 2021 – Apr 2023</p>
+                            <p class="timeline-subtitle">Intermediate</p>
+                            <p>Percentage: 79.8% &bull; Vizianagaram, Andhra Pradesh</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-card timeline-content">
+                            <h3>PSR School</h3>
+                            <p class="timeline-date">Apr 2020 – Mar 2021</p>
+                            <p class="timeline-subtitle">Matriculation</p>
+                            <p>Percentage: 99.8% &bull; Vizianagaram, Andhra Pradesh</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-container">
+                    <div class="glass-card contact-info">
+                        <h3>Contact Info</h3>
+                        <div class="contact-item">
+                            <i data-lucide="mail"></i>
+                            <a href="mailto:vamsivardhan.ippili@gmail.com">vamsivardhan.ippili@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="phone"></i>
+                            <span>+91 6302354465</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="github"></i>
+                            <a href="https://github.com/vamsi1421" target="_blank">github.com/vamsi1421</a>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="linkedin"></i>
+                            <a href="https://www.linkedin.com/in/vamsi-vardhan/" target="_blank">linkedin.com/in/vamsi-vardhan</a>
+                        </div>
+                    </div>
+                    <form class="glass-card contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+                            <i data-lucide="send" style="width:18px;height:18px;margin-right:8px;"></i>Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="https://github.com/vamsi1421" target="_blank"><i data-lucide="github"></i></a>
+                <a href="https://www.linkedin.com/in/vamsi-vardhan/" target="_blank"><i data-lucide="linkedin"></i></a>
+                <a href="mailto:vamsivardhan.ippili@gmail.com"><i data-lucide="mail"></i></a>
+            </div>
+            <p>&copy; 2025 Vamsi Vardhan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+</html>
